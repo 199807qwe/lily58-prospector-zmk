@@ -1,15 +1,26 @@
 
 ---
 include:
-  # LEFT — central half with ZMK Studio
+  # Prospector USB dongle
+  - board: xiao_ble//zmk
+    shield: lily58_dongle prospector_adapter
+    artifact-name: prospector
+
+  # Lily58 left
   - board: nice_nano//zmk
     shield: lily58_left
-    snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: lily58_left
 
-  # RIGHT — peripheral half
+  # Lily58 right
   - board: nice_nano//zmk
     shield: lily58_right
     artifact-name: lily58_right
 
+  # Settings reset
+  - board: nice_nano//zmk
+    shield: settings_reset
+    artifact-name: lily58_settings_reset
+
+  - board: xiao_ble//zmk
+    shield: settings_reset
+    artifact-name: prospector_settings_reset
