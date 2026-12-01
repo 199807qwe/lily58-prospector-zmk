@@ -1,1 +1,15 @@
 
+---
+include:
+  # LEFT — central half with ZMK Studio
+  - board: nice_nano//zmk
+    shield: lily58_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: lily58_left
+
+  # RIGHT — peripheral half
+  - board: nice_nano//zmk
+    shield: lily58_right
+    artifact-name: lily58_right
+
