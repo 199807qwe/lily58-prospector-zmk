@@ -13,11 +13,13 @@
             display-name = "Base";
 
             bindings = <
-&kp ESC   &kp N1 &kp N2 &kp N3   &kp N4   &kp N5                     &kp N6 &kp N7   &kp N8    &kp N9  &kp N0   &kp GRAVE
-&kp TAB   &kp Q  &kp W  &kp E    &kp R    &kp T                      &kp Y  &kp U    &kp I     &kp O   &kp P    &kp MINUS
-&kp LCTRL &kp A  &kp S  &kp D    &kp F    &kp G                      &kp H  &kp J    &kp K     &kp L   &kp SEMI &kp SQT
-&kp LSHFT &kp Z  &kp X  &kp C    &kp V    &kp B  &kp LBKT   &kp RBKT &kp N  &kp M    &kp COMMA &kp DOT &kp FSLH &kp RSHFT
-                        &kp LALT &kp LGUI &mo 1  &kp SPACE  &kp RET  &mo 2  &kp BSPC &kp RGUI
+&kp LSHFT &kp N1    &kp N2    &kp N3    &kp N4    &kp N5         &kp N6    &kp N7    &kp N8    &kp N9    &kp N0    &kp GRAVE
+&kp TAB   &kp Q     &kp W     &kp E     &kp R     &kp T          &kp Y     &kp U     &kp I     &kp O     &kp P     &kp MINUS
+&kp LCTRL &kp A     &kp S     &kp D     &kp F     &kp G          &kp H     &kp J     &kp K     &kp L     &kp SEMI  &kp SQT
+&kp LSHFT &kp Z     &kp X     &kp C     &kp V     &kp B     &kp LBRC &kp RBRC &kp N     &kp M     &kp COMMA &kp DOT   &kp FSLH  &kp BSPC
+
+// ТАМБ-КЛАСТЕР (ЛЕВАЯ)                                                ТАМБ-КЛАСТЕР (ПРАВАЯ)
+                    &kp LALT  &kp LGUI  &mo 1     &trans         &kp RET   &mo 2     &kp HOME  &kp END
             >;
         };
 
@@ -25,11 +27,13 @@
             display-name = "Lower";
 
             bindings = <
-&trans    &trans &trans &trans  &trans  &trans                       &trans      &trans    &trans    &trans   &trans    &trans
-&kp GRAVE &kp N1 &kp N2 &kp N3  &kp N4  &kp N5                       &kp N6      &kp N7    &kp N8    &kp N9   &kp N0    &trans
-&kp F1    &kp F2 &kp F3 &kp F4  &kp F5  &kp F6                       &trans      &kp LEFT  &kp DOWN  &kp UP   &kp RIGHT &trans
-&kp F7    &kp F8 &kp F9 &kp F10 &kp F11 &kp F12   &trans   &trans    &kp KP_PLUS &kp MINUS &kp EQUAL &kp LBKT &kp RBKT  &kp BSLH
-                        &trans  &trans  &trans    &trans   &trans    &trans      &trans    &trans
+&kp F1    &kp F2    &kp F3    &kp F4    &kp F5    &kp F6         &trans    &trans    &trans    &trans    &trans    &trans
+&kp F7    &kp F8    &kp F9    &kp F10   &kp F11   &kp F12        &kp N7    &kp N8    &kp N9    &kp N0    &kp STAR  &kp DEL
+&trans    &trans    &trans    &trans    &trans    &trans         &kp N4    &kp N5    &kp N6    &kp EQUAL &kp FSLH  &kp SQT
+&trans    &trans    &trans    &trans    &trans    &trans    &trans &trans &kp N1    &kp N2    &kp N3    &kp EQUAL &kp COMMA &kp BSLH
+
+// ТАМБ-КЛАСТЕР (ЛЕВАЯ)                                                ТАМБ-КЛАСТЕР (ПРАВАЯ)
+                    &trans    &trans    &trans    &trans         &trans    &trans    &kp DOT   &kp BSPC
             >;
         };
 
@@ -37,11 +41,13 @@
             display-name = "Raise";
 
             bindings = <
-&trans    &trans &trans &trans  &trans  &trans                       &studio_unlock      &trans    &trans    &trans   &trans    &trans
-&kp GRAVE &kp N1 &kp N2 &kp N3  &kp N4  &kp N5                       &kp N6      &kp N7    &kp N8    &kp N9   &kp N0    &trans
-&kp F1    &kp F2 &kp F3 &kp F4  &kp F5  &kp F6                       &trans      &kp LEFT  &kp DOWN  &kp UP   &kp RIGHT &trans
-&kp F7    &kp F8 &kp F9 &kp F10 &kp F11 &kp F12   &trans   &trans    &kp KP_PLUS &kp MINUS &kp EQUAL &kp LBKT &kp RBKT  &kp BSLH
-                        &trans  &trans  &trans    &trans   &trans    &trans      &trans    &trans
+&trans    &trans    &trans    &trans    &trans    &trans         &trans    &trans    &trans    &trans    &trans    &trans
+&kp TAB   &kp TAB   &kp W     &kp LEFT  &trans    &trans         &trans    &trans    &trans    &trans    &kp RIGHT &kp L
+&kp BSPC  &kp UP    &kp DEL   &trans    &trans    &trans         &trans    &trans    &trans    &trans    &kp LCTRL &kp S
+&kp LEFT  &kp DOWN  &kp RIGHT &trans    &trans    &trans    &kp N0   &trans    &trans    &kp LCTRL &kp LSHFT &kp S     &kp BSLH
+
+// ТАМБ-КЛАСТЕР (ЛЕВАЯ)                                                ТАМБ-КЛАСТЕР (ПРАВАЯ)
+                    &kp ESC   &trans    &trans    &trans         &trans    &trans    &kp PG_UP &kp PG_DN
             >;
         };
     };
